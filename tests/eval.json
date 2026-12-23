@@ -1,0 +1,617 @@
+[
+ {
+  "q": "one of our community agency people quit, how do we get their portal login shut off",
+  "ids": [
+   "ffpsa-portal-cbo-request-deactivation-of-portal-user"
+  ]
+ },
+ {
+  "q": "kid is turning 18 soon, how do i fill out the review hearing form with info and services for them",
+  "ids": [
+   "complete-the-jv-362"
+  ]
+ },
+ {
+  "q": "where do i put the livescan and clearance results for someone applying to be a foster home",
+  "ids": [
+   "rfa-recruitments-applications-complete-background-checks"
+  ]
+ },
+ {
+  "q": "wheres the one page snapshot of a persons basic info",
+  "ids": [
+   "foundational-manage-persons-person-summary-profile"
+  ]
+ },
+ {
+  "q": "how to add another office site for a vendor in the resource directory",
+  "ids": [
+   "placement-resource-management-directory-add-service-provider-location"
+  ]
+ },
+ {
+  "q": "case is being handed to a new social worker, how do I make her the main one",
+  "ids": [
+   "change-assignment-and-secondary-assignments-change-primary-worker-assignment",
+   "case-management-change-primary-assignment"
+  ]
+ },
+ {
+  "q": "got the kingap paperwork back from calsaws, how do i check it",
+  "ids": [
+   "eligibility-programs-validate-documents-received-from-calsaws"
+  ]
+ },
+ {
+  "q": "adopted kid turned 18 and the parents didnt ask to keep the payments going, how do i shut the aap case",
+  "ids": [
+   "prepare-an-aap-case-for-closure"
+  ]
+ },
+ {
+  "q": "im view only, where can I see the CANS scores",
+  "ids": [
+   "read-only-access-view-cans-assessment-results"
+  ]
+ },
+ {
+  "q": "I only have look-but-dont-touch access, how do i pull up every home the child has lived in",
+  "ids": [
+   "read-only-access-view-placement-history-report"
+  ]
+ },
+ {
+  "q": "how do i start the 300 petition after we took the kids",
+  "ids": [
+   "detention-hearing-framework-create-a-petition"
+  ]
+ },
+ {
+  "q": "where do I note that mom or dad is not mentally able to handle this",
+  "ids": [
+   "documenting-incapacitated-parent"
+  ]
+ },
+ {
+  "q": "i need to send my approval request on a referral to a different sup",
+  "ids": [
+   "investigations-engagement-and-determination-supervisor-reassign-approval-request"
+  ]
+ },
+ {
+  "q": "whats the rule on who is allowed to look at kids records, can i peek at a family im not working",
+  "ids": [
+   "fact-sheets-child-welfare-data-confidentiality-and-access-expectations-fact-sheet"
+  ]
+ },
+ {
+  "q": "the med and school stuff on the passport is out of date how do i fix it",
+  "ids": [
+   "health-education-passport-update-hep"
+  ]
+ },
+ {
+  "q": "where do i write down where the youth is going to live in their 90 day exit plan",
+  "ids": [
+   "add-housing-plan"
+  ]
+ },
+ {
+  "q": "rfa home inspection, checking the backyard and pool area where do I enter it",
+  "ids": [
+   "rfa-recruitments-applications-outdoor-activity-assessment"
+  ]
+ },
+ {
+  "q": "need to tack another allegation onto a petition thats already started",
+  "ids": [
+   "add-a-petition-allegation",
+   "detention-hearing-framework-create-petition-allegations"
+  ]
+ },
+ {
+  "q": "set aside case - where to put the deputy AG and cdss lawyer contact info",
+  "ids": [
+   "adoptions-set-aside-investigations-add-set-aside-investigation-details"
+  ]
+ },
+ {
+  "q": "our search for a missing kid turned him up, where do i record that he was located",
+  "ids": [
+   "case-management-family-finding-document-child-found"
+  ]
+ },
+ {
+  "q": "how can i see a chart of how many visits have been happening",
+  "ids": [
+   "evaluate-successful-growth-review-visitor-logs-and-statistics"
+  ]
+ },
+ {
+  "q": "san bernardino how do I check what went over to JNET",
+  "ids": [
+   "process-court-hearings-jnet-san-bernardino-only"
+  ]
+ },
+ {
+  "q": "incoming icpc kid moved, how do i add where they are living now",
+  "ids": [
+   "placement-icpc-incoming-search-for-and-add-new-child-location"
+  ]
+ },
+ {
+  "q": "I started a risk assessment by mistake, how do i get rid of it",
+  "ids": [
+   "investigations-engagement-determination-cancel-risk-assessment"
+  ]
+ },
+ {
+  "q": "adoption was finalized in court today, where do I mark that",
+  "ids": [
+   "record-the-adoption-finalization-hearing-outcome"
+  ]
+ },
+ {
+  "q": "my foster youth ran away from placement last night what do i enter",
+  "ids": [
+   "maintain-placement-record-new-unplanned-absence",
+   "case-management-family-finding-create-unauthorized-absence-record"
+  ]
+ },
+ {
+  "q": "where do i enter a kids medi-cal or private insurance card info",
+  "ids": [
+   "foundational-manage-persons-health-insurance"
+  ]
+ },
+ {
+  "q": "eligiblity record didnt link to calsaws after go live, how do i connect it by hand",
+  "ids": [
+   "eligibility-manual-foster-care-case-linking-guide"
+  ]
+ },
+ {
+  "q": "how to fill out the adoptive placment agreement that goes to the state",
+  "ids": [
+   "complete-an-ad907-ad907a-form"
+  ]
+ },
+ {
+  "q": "employee left the county, how do I turn off their sign in",
+  "ids": [
+   "admin-console-deactivate-okta-profile"
+  ]
+ },
+ {
+  "q": "view-only user, how can I tell if the brothers and sisters have been seeing each other",
+  "ids": [
+   "read-only-access-view-sibling-visits"
+  ]
+ },
+ {
+  "q": "how do I open the blacked out version of a court doc",
+  "ids": [
+   "detention-hearing-framework-view-redacted-document",
+   "documents-view-redacted-documents"
+  ]
+ },
+ {
+  "q": "how do I set up a new team under our office",
+  "ids": [
+   "admin-console-create-a-new-unit"
+  ]
+ },
+ {
+  "q": "aap worker - where do we pick the eligibility and how much the adoptive family gets paid",
+  "ids": [
+   "aap-eligibility-and-payment-selections"
+  ]
+ },
+ {
+  "q": "after an investigation gets promoted what info shows on the front page of the case",
+  "ids": [
+   "case-management-view-summary-page"
+  ]
+ },
+ {
+  "q": "non minor dependent has a baby, how do I make the plan for the other parent type mentor support",
+  "ids": [
+   "parenting-support-plan-create-a-parenting-support-plan"
+  ]
+ },
+ {
+  "q": "why did this foster parent application get pulled? where can i see the reason",
+  "ids": [
+   "viewing-the-reason-an-rfa-application-was-withdrawn"
+  ]
+ },
+ {
+  "q": "how do i change the info on the relative who is going to be the guardian for kingap",
+  "ids": [
+   "eligibility-programs-update-prospective-legal-guardian-role"
+  ]
+ },
+ {
+  "q": "where can I find the SCAR the hotline already made on my referral",
+  "ids": [
+   "investigations-engagement-determination-review-the-scar-generated-in-screening"
+  ]
+ },
+ {
+  "q": "hotline caller gave me where the family lives, how do i enter and verify it on the screening",
+  "ids": [
+   "screening-abuse-neglect-screening-address",
+   "addresses-add-and-validate-an-address-in-screening"
+  ]
+ },
+ {
+  "q": "I got a screening to approve but it should go to another supervisor",
+  "ids": [
+   "screening-supervisor-review-and-promotion-reassign-approval-request"
+  ]
+ },
+ {
+  "q": "how do I log in with the microsoft phone app code",
+  "ids": [
+   "multi-factor-authentication-using-microsoft-authenticator"
+  ]
+ },
+ {
+  "q": "we just detaned a child, how do I enter that they were taken out of the home",
+  "ids": [
+   "placement-create-a-new-removal-record"
+  ]
+ },
+ {
+  "q": "can a hotline sup send it to investigations before approving the screening",
+  "ids": [
+   "screening-supervisor-review-and-promotion-promote-screening-to-investigative-referral"
+  ]
+ },
+ {
+  "q": "transition plan needs the part about mentors and who will support them after care",
+  "ids": [
+   "add-support-services-plan"
+  ]
+ },
+ {
+  "q": "ER worker just got a new referral, where do i read what the caller reported and the allegations",
+  "ids": [
+   "investigations-engagement-determination-allegations-referral-information",
+   "investigations-engagement-determination-review-the-emergency-response-referral"
+  ]
+ },
+ {
+  "q": "called a foster home to see if they can take the child, where do i log that call",
+  "ids": [
+   "placement-create-a-new-contact-log-for-placement-provider-option"
+  ]
+ },
+ {
+  "q": "wher do I look up how much foster homes get paid in another county",
+  "ids": [
+   "financial-management-view-rate-table"
+  ]
+ },
+ {
+  "q": "i keep losing everything i typed, how do i stop that",
+  "ids": [
+   "preventing-loss-of-entered-data"
+  ]
+ },
+ {
+  "q": "we are a community agency, how do we send in whether a child qualifies for prevention services",
+  "ids": [
+   "ffpsa-portal-cbo-creating-prevention-services-candidacy-determinations"
+  ]
+ },
+ {
+  "q": "need the SOC 152 for a youth in transitional housing",
+  "ids": [
+   "placement-transitional-housing-program-generate-soc-152-document"
+  ]
+ },
+ {
+  "q": "how do i ask for something like a bed or car seat for a family",
+  "ids": [
+   "create-complete-an-item-request"
+  ]
+ },
+ {
+  "q": "county admin here, how do i manage who has accounts to get into cares",
+  "ids": [
+   "admin-console-worker-management-in-okta"
+  ]
+ },
+ {
+  "q": "how to change a parents cell number",
+  "ids": [
+   "foundational-manage-persons-phone-numbers",
+   "addresses-add-a-person-s-phone-number"
+  ]
+ },
+ {
+  "q": "where are the canned reports at",
+  "ids": [
+   "reports-pre-built-tableau-reports",
+   "read-only-access-view-reports-on-tableau",
+   "read-only-access-find-and-view-reports-in-tableau"
+  ]
+ },
+ {
+  "q": "set aside report got approved, how do i note that we sent it to the deputy AG",
+  "ids": [
+   "adoptions-set-aside-investigations-document-sending-the-set-aside-report-to-dag-and-legal"
+  ]
+ },
+ {
+  "q": "where do the cases newly given to me show up when i log in",
+  "ids": [
+   "case-management-current-case-assignments"
+  ]
+ },
+ {
+  "q": "got the minute order from court, how do i atach it",
+  "ids": [
+   "process-court-hearings-upload-court-minute-orders"
+  ]
+ },
+ {
+  "q": "sibling group of 7, how do i file the petition when it wont fit them all",
+  "ids": [
+   "preparing-juvenile-dependency-petitions-for-cases-involving-more-than-five-children"
+  ]
+ },
+ {
+  "q": "as a cm supervisor how will i know theres a new case waiting for me to assign",
+  "ids": [
+   "case-management-notification-of-new-case-for-assignment"
+  ]
+ },
+ {
+  "q": "18 year old mutual agreement form for a probate guardianship youth",
+  "ids": [
+   "complete-the-soc-155b"
+  ]
+ },
+ {
+  "q": "where do i start filling in the details on a complaint against a foster home",
+  "ids": [
+   "complaints-complete-complaint-information"
+  ]
+ },
+ {
+  "q": "judge told the dad to come back next hearing, where do i record that",
+  "ids": [
+   "document-and-view-if-a-party-has-been-ordered-back-to-a-hearing"
+  ]
+ },
+ {
+  "q": "how do i write up the worry statements on the safety plan, what happened and what we're scared will happen",
+  "ids": [
+   "safety-plan-add-harm-and-danger-statements"
+  ]
+ },
+ {
+  "q": "how to print the final rfa home approval write-up",
+  "ids": [
+   "rfa-recruitments-applications-generate-rfa-written-report"
+  ]
+ },
+ {
+  "q": "i called the trafficking hotline about a kid, where does that get documented",
+  "ids": [
+   "record-contact-with-the-national-human-trafficking-hotline"
+  ]
+ },
+ {
+  "q": "where do i put tatoos, scars, hair and eye color",
+  "ids": [
+   "foundational-manage-persons-physical-descriptions"
+  ]
+ },
+ {
+  "q": "my court report is done how do i send it to my sup",
+  "ids": [
+   "submit-a-court-report-for-sup-rev-and-approval",
+   "submit-court-report-for-supervisor-review-approval",
+   "detention-hearing-framework-submit-court-report-for-supervisor-review-and-approval"
+  ]
+ },
+ {
+  "q": "already use cares but want to add a second way to get my login codes",
+  "ids": [
+   "multi-factor-authentication-enrolling-in-an-mfa-method-as-an-existing-user"
+  ]
+ },
+ {
+  "q": "same person is in the system twice, can i combine them",
+  "ids": [
+   "person-s-person-merge",
+   "person-and-provider-merge-fact-sheet"
+  ]
+ },
+ {
+  "q": "need a printout of all the places this kid has been placed",
+  "ids": [
+   "maintain-placement-print-child-placement-history"
+  ]
+ },
+ {
+  "q": "how can i tell if the family is making progress on their goals over time",
+  "ids": [
+   "evaluate-successful-growth-track-case-plan-goal-progress"
+  ]
+ },
+ {
+  "q": "child needs psych meds, where do i get the JV-223 form",
+  "ids": [
+   "additional-hearings-other-courts-documentation"
+  ]
+ },
+ {
+  "q": "doing presumptive transfer and the kids address needs changing and check meds",
+  "ids": [
+   "update-child-s-placement-address"
+  ]
+ },
+ {
+  "q": "adoptive parents called asking for help years after the adoption, how do i log it",
+  "ids": [
+   "create-a-post-adoption-services-request"
+  ]
+ },
+ {
+  "q": "uncle wants to see the kids, how do i record whether he's allowed to visit",
+  "ids": [
+   "case-management-visitation-determinations"
+  ]
+ },
+ {
+  "q": "probate guardianship youth wants to stay in care past 18, where do i enter how they qualify",
+  "ids": [
+   "nrlg-only-probate-court-efc-participation-criteria"
+  ]
+ },
+ {
+  "q": "what do i need to document before the judge ends jurisdiction on a non minor dependent",
+  "ids": [
+   "document-rules-of-court-5-555-c"
+  ]
+ },
+ {
+  "q": "how to scedule a CFT",
+  "ids": [
+   "cm-engagement-services-cft-create-a-new-team-meeting"
+  ]
+ },
+ {
+  "q": "how do i put the alledged victim on a referral",
+  "ids": [
+   "person-s-add-a-new-core-participant-record"
+  ]
+ },
+ {
+  "q": "state sent back the acknowledgment that they got our freeing packet, what do i do with it",
+  "ids": [
+   "record-delivery-freeing-packet-confirm-receipt-ad4333"
+  ]
+ },
+ {
+  "q": "a unit is shutting down, how to deactivate it and its staff",
+  "ids": [
+   "admin-console-inactivate-unit-staff-unit-and-inbox",
+   "admin-console-close-a-unit"
+  ]
+ },
+ {
+  "q": "county paid for emergency child care bridge outside of calsaws, where can i see that payment on the case",
+  "ids": [
+   "financial-management-access-assistance-external-system-assistance-cost-records-from-a-case"
+  ]
+ },
+ {
+  "q": "calsaws eligibility worker asking should i put a reason when a parents income ends",
+  "ids": [
+   "eligibility-resource-must-not-document-an-income-end-date-reason"
+  ]
+ },
+ {
+  "q": "cant figure out how to add FR or FM to my case",
+  "ids": [
+   "case-management-add-service-component"
+  ]
+ },
+ {
+  "q": "how do i add the childs attorney as a participant",
+  "ids": [
+   "person-s-add-a-new-other-participant-support-participant",
+   "process-court-hearings-associate-assign-attorneys"
+  ]
+ },
+ {
+  "q": "doing the yearly safety check of an already approved foster home, where is the rfa 03",
+  "ids": [
+   "maintain-rfh-complete-home-health-and-safety-assessment"
+  ]
+ },
+ {
+  "q": "child going out of state, how do i make the 100B",
+  "ids": [
+   "placement-icpc-outgoing-generate-icpc-100b"
+  ]
+ },
+ {
+  "q": "worker is out and someone new is taking over their whole load, admin side",
+  "ids": [
+   "admin-console-caseload-transfer",
+   "admin-console-bulk-assignment-from-caseload-to-caseload-updated-06-18-2026"
+  ]
+ },
+ {
+  "q": "need to set a special hearing because the parents arent following the case plan",
+  "ids": [
+   "additional-hearings-request-case-plan-compliance-hearing"
+  ]
+ },
+ {
+  "q": "made a prevention request on a screening by accident, can i delete it",
+  "ids": [
+   "screening-prevention-service-request-delete-a-prevention-services-request"
+  ]
+ },
+ {
+  "q": "what does office-wide read actually let someone see",
+  "ids": [
+   "admin-console-override-access-descriptions"
+  ]
+ },
+ {
+  "q": "new facts, need a more restrictive placement - how do i do the 387",
+  "ids": [
+   "detention-hearing-framework-wic-387-supplemental-petition"
+  ]
+ },
+ {
+  "q": "kid took off before we could even place him, how do i enter that",
+  "ids": [
+   "eligibility-logging-an-absence-at-time-of-removal-in-cws-cares-guide"
+  ]
+ },
+ {
+  "q": "how to print the presumptive transfer informing notice",
+  "ids": [
+   "generate-an-informing-notice"
+  ]
+ },
+ {
+  "q": "how do I edit an existing case plan",
+  "ids": [
+   "case-plan-update-case-plan"
+  ]
+ },
+ {
+  "q": "substantiated physical abuse, how do i send the perp to the CACI registry",
+  "ids": [
+   "investigations-engagement-determination-record-and-generate-child-abuse-central-index-caci"
+  ]
+ },
+ {
+  "q": "doing a tribal customary adoption, where do i write up whether the parents and kid are a good match",
+  "ids": [
+   "create-a-tca-pcss"
+  ]
+ },
+ {
+  "q": "can i work on the detention report in word on my computer offline",
+  "ids": [
+   "detention-hearing-framework-download-the-court-report"
+  ]
+ },
+ {
+  "q": "how do i do proof of service for the jv510",
+  "ids": [
+   "generate-proof-of-service-form-jv-510"
+  ]
+ }
+]

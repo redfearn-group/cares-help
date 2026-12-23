@@ -40,11 +40,12 @@ export function stem(w) {
   return w.replace(/([^aeiouls])\1$/, "$1").replace(/e$/, "");
 }
 
-export function tokens(text) {
+function rawWords(text) {
   let t = String(text).toLowerCase().replace(/['\u2019]/g, "");
   for (const [re, to] of PHRASES) t = t.replace(re, to);
-  return (t.match(/[a-z0-9]+(?:\.[0-9]+)?/g) || []).filter(w => !STOP.has(w) && (w.length > 1 || /\d/.test(w))).map(stem);
+  return (t.match(/[a-z0-9]+(?:\.[0-9]+)?/g) || []).filter(w => !STOP.has(w) && (w.length > 1 || /\d/.test(w)));
 }
+export const tokens = text => rawWords(text).map(stem);
 
 for (const g of GROUPS) {
   const words = g.split(" ").map(stem);
@@ -103,13 +104,17 @@ function distance(a, b, max) {
   return prev[b.length];
 }
 
-function respell(ix, w) {
-  if (w.length < 4 || /\d/.test(w)) return null;
-  const max = w.length > 7 ? 2 : 1;
+// Finds a common word one or two letters away from what was typed, before or after its ending is trimmed.
+function respell(ix, raw, floor = 0) {
+  if (raw.length < 4 || /\d/.test(raw)) return null;
   let best = null, rank = Infinity;
-  for (const [v, n] of ix.byLetter.get(w[0]) || []) {
-    const d = distance(w, v, max);
-    if (d <= max && d - Math.log10(n) / 10 < rank) { best = v; rank = d - Math.log10(n) / 10; }
+  for (const w of new Set([raw, stem(raw)])) {
+    const max = w.length > 7 ? 2 : 1;
+    for (const [v, n] of ix.byLetter.get(w[0]) || []) {
+      if (n < floor) continue;
+      const d = distance(w, v, max);
+      if (d <= max && d - Math.log10(n) / 5 < rank) { best = v; rank = d - Math.log10(n) / 5; }
+    }
   }
   return best;
 }
@@ -119,14 +124,13 @@ export const GUIDES = new Set(["guide", "workaround", "practice"]);
 // Returns {results: [{doc, score, coverage}], weak, corrected: [[typed, used]]}
 export function search(ix, query, { limit = 10, kinds = null } = {}) {
   const terms = [], corrected = [];
-  for (const t of new Set(tokens(query))) {
-    if (ix.post.has(t)) terms.push([t, t]);
-    else {
-      const syn = [...(SYN.get(t) || [])].some(s => ix.post.has(s));
-      const fixed = syn ? null : respell(ix, t);
-      if (fixed) corrected.push([t, fixed]);
-      terms.push([t, fixed || t]);
-    }
+  const typed = new Map(rawWords(query).map(w => [stem(w), w]));
+  for (const [t, raw] of typed) {
+    const found = ix.post.get(t)?.length || 0, syn = [...(SYN.get(t) || [])].some(s => ix.post.has(s));
+    // A word seen only once or twice may be a typing slip in one of the state's own documents.
+    const fixed = syn || found > 4 ? null : respell(ix, raw, found ? 100 : 0);
+    if (fixed && fixed !== t) corrected.push([raw, fixed]);
+    terms.push([t, fixed || t]);
   }
   if (!terms.length) return { results: [], weak: true, corrected };
 

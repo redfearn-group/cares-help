@@ -20,6 +20,11 @@ test("misspelled words still match", () => {
   assert.equal(top("create a referal"), "referral");
   assert.deepEqual(search(ix, "referal").corrected.length, 1);
 });
+test("a slip that also appears in a state document is still corrected", () => {
+  const many = Array.from({ length: 60 }, (_, i) => doc("a" + i, `Address step ${i}`, "homeless address"));
+  const big = openIndex(buildIndex([...many, doc("slip", "Mail", "adress"), doc("hotel", "Hotel", "hotel")]));
+  assert.match(search(big, "homeles adress").results[0].doc.id, /^a\d/);
+});
 test("old CWS/CMS term finds the new one", () => assert.equal(top("Where did the client notebook go?"), "profile"));
 test("everyday wording", () => assert.equal(top("new phone, locked out, can't sign in"), "mfa"));
 test("empty and filler-only searches", () => {

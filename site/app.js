@@ -91,7 +91,7 @@ async function ask(q) {
   const rest = r => r.results.map(x => x.doc).filter(d => d !== best);
   const fixed = guides.corrected.length ? ` Also searched for a corrected spelling.` : "";
   document.title = "Results: CARES Guide Search (unofficial)";
-  await show(best ? `Best match: ${best.title}.${fixed}` : "", async () => [
+  await show(best ? `Best match: ${best.title.replace(/[.?!]$/, "")}.${fixed}` : "", async () => [
     ...(best ? [await card(best, 2)] : [make("div", { className: "weak" },
       make("p", {}, make("strong", { textContent: "Nothing here clearly answers that." })),
       make("p", { textContent: "Try the name of the screen, form or task. If you are stuck, ask your supervisor or super user, or call the Help Desk at (800) 830-1868." }))]),
