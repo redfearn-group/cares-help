@@ -207,9 +207,11 @@ def when(modified):
 
 
 DOCS = {}
+KINDS = ("guide", "workaround", "practice", "faq", "training-qa", "known-issue", "term", "video")
 
 
 def write(kind, sid, title, body, url, updated="", categories=(), **extra):
+    assert kind in KINDS, kind
     base, n = sid, 2
     while sid in DOCS:
         sid, n = f"{base}-{n}", n + 1
@@ -261,7 +263,13 @@ def guides(manifest):
         if key in bodies:
             continue
         clean = re.sub(r"^Desk Guide\s*-\s*", "", title)
-        bodies[key] = write(kind, slug(clean), clean, body, e["url"], e["updated"] or when(e["modified"]), cats)
+        updated = e["updated"] or when(e["modified"])
+        sid = slug(clean)
+        # A few titles carry the date in an unusual form. The id keeps it; the shown title does not.
+        m = re.search(r"\s*(?:Updated)?\s*-\s*(\d\d)\.(\d\d)\.(\d{4})$", clean)
+        if m:
+            clean, updated = clean[:m.start()], f"{m[3]}-{m[1]}-{m[2]}"
+        bodies[key] = write(kind, sid, clean, body, e["url"], updated, cats)
 
 
 def faqs():
@@ -354,8 +362,9 @@ def videos(manifest):
 
 def main():
     manifest = json.loads((ROOT / "sources/manifest.json").read_text("utf8"))
-    for d in CONTENT.glob("*/"):
-        shutil.rmtree(d)
+    # Only the folders this script writes. content/questions is written separately and must survive.
+    for kind in KINDS:
+        shutil.rmtree(CONTENT / kind, ignore_errors=True)
     guides(manifest)
     tables(manifest)
     faqs()

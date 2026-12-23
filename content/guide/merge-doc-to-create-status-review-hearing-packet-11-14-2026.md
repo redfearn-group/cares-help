@@ -1,8 +1,8 @@
 ---
 id: "merge-doc-to-create-status-review-hearing-packet-11-14-2026"
 kind: "guide"
-title: "Merge Doc to Create Status Review Hearing Packet - 11.14.2026"
-updated: "2026-12-02"
+title: "Merge Doc to Create Status Review Hearing Packet"
+updated: "2026-11-14"
 categories: ["Status Reviews"]
 url: "https://static-cwds-io.s3.us-west-1.amazonaws.com/uploads/portals/implementation/Quick+Access/CWS-CARES+V1/Quick+Guides/Status+Reviews/Merge+Doc+to+Create+Status+Review+Hearing+Packet+-+11.14.2026.docx"
 ---

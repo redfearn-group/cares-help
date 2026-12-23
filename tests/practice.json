@@ -1,0 +1,799 @@
+[
+ {
+  "q": "second parent needs to go on the resource family app",
+  "ids": [
+   "rfa-recruitments-applications-add-applicant"
+  ]
+ },
+ {
+  "q": "aap agreement is in, need to send the new payment amount over to calsaws",
+  "ids": [
+   "create-a-new-rate-requests-to-calsaws",
+   "complete-an-aap2-form"
+  ]
+ },
+ {
+  "q": "court report coming up for a youth over 18, how do I write it",
+  "ids": [
+   "create-a-nmd-status-review-report"
+  ]
+ },
+ {
+  "q": "where do I check eligability info before it goes to calsaws",
+  "ids": [
+   "eligiblity-redetermine-eligibility-review-update-eligibility-record"
+  ]
+ },
+ {
+  "q": "how to put what we want the parents and kid to accomplish into the plan",
+  "ids": [
+   "case-plan-objectives"
+  ]
+ },
+ {
+  "q": "im the hotline sup, how do i sign off on a call report a screener sent me",
+  "ids": [
+   "screening-supervisor-review-and-promotion-approve-a-screening"
+  ]
+ },
+ {
+  "q": "where is the hotline tool that says if we need to respond",
+  "ids": [
+   "screening-abuse-neglect-sdm-hotline-assessment"
+  ]
+ },
+ {
+  "q": "someone called in a concern about one of our foster homes",
+  "ids": [
+   "screening-create-rfh-complaint",
+   "screening-create-screening-rfh-complaint"
+  ]
+ },
+ {
+  "q": "finishing up an adoption set aside, what do I do before i can close it",
+  "ids": [
+   "adoptions-set-aside-investigations-prepare-a-set-aside-investigation-for-closure"
+  ]
+ },
+ {
+  "q": "what info shows up on the caregiver side of the RFA portal after we enter it",
+  "ids": [
+   "view-additional-information-populated-into-the-rfa-portal-application-from-cares"
+  ]
+ },
+ {
+  "q": "need immediate steps written down so child can stay home while we investigate",
+  "ids": [
+   "safety-plan-create-a-safety-plan"
+  ]
+ },
+ {
+  "q": "home assessment section about food in the house",
+  "ids": [
+   "rfa-recruitments-applications-food-nutrition-assessment"
+  ]
+ },
+ {
+  "q": "is there a way to see if we're late on reporting a missing youth",
+  "ids": [
+   "view-compliance-issues-with-reporting-runaway-or-abducted-child"
+  ]
+ },
+ {
+  "q": "is the adoption assistance amount right? where to double check",
+  "ids": [
+   "validating-aap-payment-rates-on-the-aap-6"
+  ]
+ },
+ {
+  "q": "what the child needs in a foster home, bedroom sharing, likes, where to record",
+  "ids": [
+   "placement-create-a-new-placement-needs-record"
+  ]
+ },
+ {
+  "q": "CANS won't generate in the outside system, how do I set up the caregiver",
+  "ids": [
+   "documenting-caregiver-role-to-generate-the-cans-assessment-in-p-cis"
+  ]
+ },
+ {
+  "q": "foster home application is done, how do i send it up for sign off",
+  "ids": [
+   "rfa-recruitments-applications-submit-application-for-approval"
+  ]
+ },
+ {
+  "q": "where do adoption workers note placement preferences on the child location",
+  "ids": [
+   "documenting-placement-preferences-related-to-child-location"
+  ]
+ },
+ {
+  "q": "how do I put a hold on a foster home, like when they go on vacation",
+  "ids": [
+   "resource-family-home-pending-event-guide"
+  ]
+ },
+ {
+  "q": "how can I look up what cases are on each worker's list",
+  "ids": [
+   "admin-console-caseload-summary-search",
+   "reviewing-staff-caseloads-and-work-items-as-a-supervisor"
+  ]
+ },
+ {
+  "q": "teen in care has a baby, how to show she is a parenting youth",
+  "ids": [
+   "shared-responsibility-plan-add-parenting-relationship-status"
+  ]
+ },
+ {
+  "q": "graph of how many meetings were attended",
+  "ids": [
+   "evaluate-successful-growth-review-meeting-statistics"
+  ]
+ },
+ {
+  "q": "relative wants to be legal guardian, what assessment do I do for kin gap",
+  "ids": [
+   "eligibility-programs-complete-prospective-legal-guardian-assessment"
+  ]
+ },
+ {
+  "q": "add a new hire's college degree to their profile",
+  "ids": [
+   "admin-console-add-worker-education-in-cws-cares"
+  ]
+ },
+ {
+  "q": "18 year old needs the AFDC statement of facts filled out for AB12",
+  "ids": [
+   "eligibility-programs-complete-fc2nm"
+  ]
+ },
+ {
+  "q": "child started at a new school",
+  "ids": [
+   "health-and-education-passport-school-enrollment",
+   "foundational-manage-persons-school-enrollment"
+  ]
+ },
+ {
+  "q": "give someone a to do item from the family meeting",
+  "ids": [
+   "assigning-cft-action-items-to-people-associated-to-the-case"
+  ]
+ },
+ {
+  "q": "new abuse call just came in and I cant figure out how to start it",
+  "ids": [
+   "screening-abuse-neglect-create-a-screening-and-complete-initial-page"
+  ]
+ },
+ {
+  "q": "which school did the child go to before removal, where to put it",
+  "ids": [
+   "health-and-education-passport-create-a-new-school-of-origin"
+  ]
+ },
+ {
+  "q": "coroner and our agency made their decision on the death, where to enter it",
+  "ids": [
+   "investigations-fatality-near-fatality-agency-final-determination"
+  ]
+ },
+ {
+  "q": "home inspection found stuff to fix and the family fixed it, where do I attach the proof",
+  "ids": [
+   "rfa-recruitments-applications-verification-of-corrections"
+  ]
+ },
+ {
+  "q": "kid moved to a new foster home today how do i put that in",
+  "ids": [
+   "placement-create-a-new-child-location-record"
+  ]
+ },
+ {
+  "q": "the computer made an adoption services request on its own after the 26 hearing got set, what do i do with it",
+  "ids": [
+   "adoptions-review-and-submit-a-system-created-adoptions-services-request"
+  ]
+ },
+ {
+  "q": "how do I start a notice for the detention hearing",
+  "ids": [
+   "detention-hearing-framework-create-notice"
+  ]
+ },
+ {
+  "q": "last report to the judge before the adoption is done",
+  "ids": [
+   "create-a-final-court-report"
+  ]
+ },
+ {
+  "q": "youth needs a state ID or social security card, where do I track that he applied",
+  "ids": [
+   "foundational-manage-persons-identification-applications"
+  ]
+ },
+ {
+  "q": "mom got a restraining order against dad. where does that go",
+  "ids": [
+   "foundational-manage-persons-restraining-order-information"
+  ]
+ },
+ {
+  "q": "child placed with grandma in another state, how to enter the new home",
+  "ids": [
+   "placement-icpc-outgoing-create-outgoing-icpc-child-location"
+  ]
+ },
+ {
+  "q": "potential foster parent called asking about becoming one, log the inquiry",
+  "ids": [
+   "legal-action-recording-a-recruitment-inquiry"
+  ]
+ },
+ {
+  "q": "starting a brand new case plan from scratch",
+  "ids": [
+   "case-plan-create-a-case-plan"
+  ]
+ },
+ {
+  "q": "doctor wants to prescribe something and i need to record the parents said ok",
+  "ids": [
+   "health-and-education-passport-adding-medical-consent"
+  ]
+ },
+ {
+  "q": "how can I see if this family has had referrals with us before, before going out",
+  "ids": [
+   "reviewing-a-child-s-prior-child-welfare-history",
+   "foundational-manage-persons-related-units-of-work",
+   "evaluate-successful-growth-view-child-welfare-history"
+  ]
+ },
+ {
+  "q": "caller doesn't meet abuse criteria but family needs help, send them to community services",
+  "ids": [
+   "creating-and-routing-community-resources-and-referrals-pathway-referrals"
+  ]
+ },
+ {
+  "q": "where can I read the answers from a past CANS",
+  "ids": [
+   "evaluate-successful-growth-view-cans-assessment-details"
+  ]
+ },
+ {
+  "q": "youth graduated and we gave him a gift card reward, where to record it",
+  "ids": [
+   "document-ilp-incentives"
+  ]
+ },
+ {
+  "q": "parent signed the 90 day plan on paper, how do I mark that",
+  "ids": [
+   "add-signatures"
+  ]
+ },
+ {
+  "q": "doctor confirmed the child almost died from abuse, what extra questions do I fill out",
+  "ids": [
+   "investigations-fatality-near-fatality-incident-follow-up-for-near-fatality"
+  ]
+ },
+ {
+  "q": "list the adults a teen aging out wants to stay in touch with",
+  "ids": [
+   "add-permanent-connections"
+  ]
+ },
+ {
+  "q": "where do I write up the schedule for how mom sees her kids",
+  "ids": [
+   "case-management-visitation-plan"
+  ]
+ },
+ {
+  "q": "add the youth's mentor to the TILP",
+  "ids": [
+   "transitional-independent-living-plan-tilp-add-persons-involved"
+  ]
+ },
+ {
+  "q": "worker quit, how do I move all her cases to another worker's list at once",
+  "ids": [
+   "admin-console-bulk-assignment-from-caseload-to-caseload-updated-06-18-2026"
+  ]
+ },
+ {
+  "q": "I have to show I tried to see every child during the investigation",
+  "ids": [
+   "investigations-engagement-determination-contact-notes-tribal-inquiries"
+  ]
+ },
+ {
+  "q": "can't figure out how to turn off a caseload nobody uses anymore",
+  "ids": [
+   "admin-console-inactivate-caseload"
+  ]
+ },
+ {
+  "q": "family appealed and it went to state hearings, how do I make the statement of facts",
+  "ids": [
+   "legal-action-assess-for-legal-action-state-hearing-division"
+  ]
+ },
+ {
+  "q": "where do I find the reject button for stuff my case workers submit",
+  "ids": [
+   "case-management-approve-reject-reassign-or-recall"
+  ]
+ },
+ {
+  "q": "changed the allegation and now the DOJ indexing form is wrong",
+  "ids": [
+   "investigations-engagement-determination-child-abuse-or-severe-neglect-indexing-form-bcia-8"
+  ]
+ },
+ {
+  "q": "county linking list - cant link the foster care eligibility to the calsaws case",
+  "ids": [
+   "troubleshooting-manual-foster-care-case-linking"
+  ]
+ },
+ {
+  "q": "grandma can't do the yearly relative caregiver redetermination form herself",
+  "ids": [
+   "eligibility-redetermine-eligibility-generate-the-arc2"
+  ]
+ },
+ {
+  "q": "where do I document we ran the foster youth's credit check",
+  "ids": [
+   "foundational-manage-persons-credit-report-history"
+  ]
+ },
+ {
+  "q": "where do i enter if baby was born male or female",
+  "ids": [
+   "document-sex-at-birth-in-person-profile"
+  ]
+ },
+ {
+  "q": "child has special medical needs, where do I put that so it shows on the passport",
+  "ids": [
+   "health-and-education-passport-health-summary"
+  ]
+ },
+ {
+  "q": "kid ran away last week and the date is wrong, how to fix that entry",
+  "ids": [
+   "maintain-placement-view-and-edit-absence"
+  ]
+ },
+ {
+  "q": "the CASA isn't listed on the hearing, how to add them",
+  "ids": [
+   "add-associate-other-participants-to-hearing",
+   "detention-hearing-framework-add-participants-to-a-hearing"
+  ]
+ },
+ {
+  "q": "someone didn't show to the family team meeting, how to mark it",
+  "ids": [
+   "cm-engagement-services-cft-update-attendee-status"
+  ]
+ },
+ {
+  "q": "how to make the hearing notice for a 6 month review",
+  "ids": [
+   "create-a-notice"
+  ]
+ },
+ {
+  "q": "client is homeless, what do I put for adress",
+  "ids": [
+   "recording-an-unhoused-person-s-address-information"
+  ]
+ },
+ {
+  "q": "24 month update on a foster home is done, how to send it to my supervisior",
+  "ids": [
+   "maintain-rfh-submit-request-to-supervisor"
+  ]
+ },
+ {
+  "q": "need a release signed before the family team meeting",
+  "ids": [
+   "cm-engagement-services-cft-obtain-and-upload-release-of-information"
+  ]
+ },
+ {
+  "q": "where is the SDM risk tool after I finish the allegation findings",
+  "ids": [
+   "investigations-engagement-determination-complete-risk-assessment"
+  ]
+ },
+ {
+  "q": "cant figure out where kids shots go",
+  "ids": [
+   "case-management-health-records",
+   "foundational-manage-persons-health-records-document-immunizations",
+   "health-and-education-passport-create-immunization-information-records"
+  ]
+ },
+ {
+  "q": "who do I call when the system isnt working and I need help",
+  "ids": [
+   "fact-sheets-cws-cares-support-model-fact-sheet"
+  ]
+ },
+ {
+  "q": "record the braclet info for a surrendered newborn",
+  "ids": [
+   "foundational-manage-persons-safely-surrendered-baby-forms",
+   "screening-safely-surrendered-baby-enter-screening-person"
+  ]
+ },
+ {
+  "q": "add a staff person to an agency in the resource directory",
+  "ids": [
+   "placement-resource-management-directory-add-service-provider-persons"
+  ]
+ },
+ {
+  "q": "registered sex offender address check, where to note I visited the home",
+  "ids": [
+   "complaints-document-contact-for-investigation"
+  ]
+ },
+ {
+  "q": "how can a supervisor keep an eye on whether workers reports are getting done",
+  "ids": [
+   "monitor-staff-progress-reports"
+  ]
+ },
+ {
+  "q": "where's the surrendered baby form the system makes after approval",
+  "ids": [
+   "investigations-safely-surrendered-baby-view-the-soc-880"
+  ]
+ },
+ {
+  "q": "not sure which abuse type to pick on a new call",
+  "ids": [
+   "selecting-an-allegation-type-or-subtype-during-intake"
+  ]
+ },
+ {
+  "q": "where do I enter where the surrendered infant is",
+  "ids": [
+   "screening-safely-surrendered-baby-screening-address"
+  ]
+ },
+ {
+  "q": "county opened a new building, add it in the system",
+  "ids": [
+   "admin-console-create-a-new-office"
+  ]
+ },
+ {
+  "q": "we're shutting down one of our office locations",
+  "ids": [
+   "admin-console-inactivate-office"
+  ]
+ },
+ {
+  "q": "case already closed but need to add papers for kin gap rate increse",
+  "ids": [
+   "uploading-additional-documentation-to-a-previously-closed-case-for-kin-gap-rate-change-req"
+  ]
+ },
+ {
+  "q": "add goals steps for a nonminor in the independent living case plan",
+  "ids": [
+   "tilcp-add-objectives"
+  ]
+ },
+ {
+  "q": "change due date on a to do",
+  "ids": [
+   "task-edit-a-current-task-in-a-record"
+  ]
+ },
+ {
+  "q": "the permanency goal filled in by itself on the TILCP, where to see it",
+  "ids": [
+   "tilcp-view-goals"
+  ]
+ },
+ {
+  "q": "aap case got closed by mistake, need it open again",
+  "ids": [
+   "re-opening-an-aap-case"
+  ]
+ },
+ {
+  "q": "a child died and nobody entered it at screening",
+  "ids": [
+   "investigations-fatality-near-fatality-record-fatality-near-fatality-information"
+  ]
+ },
+ {
+  "q": "who is helping the youth with college, where to list them",
+  "ids": [
+   "foundational-manage-persons-post-secondary-education-support-person",
+   "health-and-education-passport-post-secondary-education-support-person"
+  ]
+ },
+ {
+  "q": "where do I find the screenings waiting on me",
+  "ids": [
+   "screening-supervisor-review-and-promotion-find-and-review-screening"
+  ]
+ },
+ {
+  "q": "the judge's finding isn't in the dropdown",
+  "ids": [
+   "documenting-court-findings-that-are-not-available-in-cws-cares"
+  ]
+ },
+ {
+  "q": "brand new employee needs a login",
+  "ids": [
+   "admin-console-create-a-new-user-in-okta",
+   "admin-console-worker-management-in-okta"
+  ]
+ },
+ {
+  "q": "youth is turning 18 next year and not going home, which plan do I have to make",
+  "ids": [
+   "tilcp-create-the-transitional-independent-living-case-plan-tilcp"
+  ]
+ },
+ {
+  "q": "how to log that I searched for relatives",
+  "ids": [
+   "case-management-family-finding-document-family-finding-search-efforts"
+  ]
+ },
+ {
+  "q": "send the 300 petition to my supervisor",
+  "ids": [
+   "detention-hearing-framework-submit-petition-for-review-and-approval"
+  ]
+ },
+ {
+  "q": "parent is fighting being listed on the child abuse index, how to set up the hearing",
+  "ids": [
+   "investigations-engagement-determination-create-a-new-administrative-record-and-hearing"
+  ]
+ },
+ {
+  "q": "sign up a 16 year old for ILP",
+  "ids": [
+   "extended-foster-care-create-an-ilp-referral"
+  ]
+ },
+ {
+  "q": "we're a community provider and our address is wrong in the portal, how to ask for a change",
+  "ids": [
+   "ffpsa-portal-cbo-request-updates-to-the-ffpsa-provider-details"
+  ]
+ },
+ {
+  "q": "I have a referral number, how do I pull it up",
+  "ids": [
+   "fact-sheets-cws-cares-id-search-fact-sheet",
+   "global-search-guidance"
+  ]
+ },
+ {
+  "q": "child moving to another county and mental health services need to follow, send the notice",
+  "ids": [
+   "create-provide-presumptive-transfer-notification"
+  ]
+ },
+ {
+  "q": "which button makes the child death report to send to the state",
+  "ids": [
+   "investigations-fatality-near-fatality-generate-soc-826"
+  ]
+ },
+ {
+  "q": "supervisor needs to fix an answer on a safety assessment and approve it",
+  "ids": [
+   "case-management-and-engagement-services-assessments-supervisor-update-approve-sdm-assessme"
+  ]
+ },
+ {
+  "q": "looking for a group home for a high needs kid, how to search and attach it",
+  "ids": [
+   "placement-strtp-search-and-associate-strtp-placement-options"
+  ]
+ },
+ {
+  "q": "jurisdiction report is filled in, how do I get it to make the actual document",
+  "ids": [
+   "generate-the-jurisdiction-or-disposition-report"
+  ]
+ },
+ {
+  "q": "where do I type my home visit notes",
+  "ids": [
+   "contact-log-tribal-inquiries-create-a-new-contact-note"
+  ]
+ },
+ {
+  "q": "abuse happened at two different places, do I need two allegations?",
+  "ids": [
+   "creating-multiple-location-of-incident-address-records-for-a-single-allegation-record"
+  ]
+ },
+ {
+  "q": "finished checking on the sex offender living near a foster home, record the result",
+  "ids": [
+   "complaints-document-rso-address-investigation-findings"
+  ]
+ },
+ {
+  "q": "former foster youth wants back in at 19, reopen his case?",
+  "ids": [
+   "reopen-case"
+  ]
+ },
+ {
+  "q": "fire escape and disaster plan part of home safety check",
+  "ids": [
+   "rfa-recruitments-applications-emergency-procedures-assessment"
+  ]
+ },
+ {
+  "q": "set up a queue where new referrals land before someone gets assigned",
+  "ids": [
+   "admin-console-add-assignment-desk-office-staff-and-activate"
+  ]
+ },
+ {
+  "q": "how to start a brand new foster parent application",
+  "ids": [
+   "rfa-recruitments-applications-create-a-new-application"
+  ]
+ },
+ {
+  "q": "caregivers want to fight our decision not to let them adopt",
+  "ids": [
+   "document-a-pcss-grievance"
+  ]
+ },
+ {
+  "q": "make a referral to a community org from a screening",
+  "ids": [
+   "screening-prevention-service-request-create-a-prevention-service-request"
+  ]
+ },
+ {
+  "q": "how do I find an open foster home",
+  "ids": [
+   "using-placement-search",
+   "placement-search-and-associate-placement-provider-options"
+  ]
+ },
+ {
+  "q": "an 18 year old says something unsafe happened at a past foster home, how to say which home",
+  "ids": [
+   "identifying-the-rfh-where-nmd-safety-concern-occurred"
+  ]
+ },
+ {
+  "q": "where do i see a persons past history from their profile",
+  "ids": [
+   "foundational-manage-persons-related-units-of-work",
+   "viewing-past-work-items-under-child-welfare-history",
+   "reviewing-a-child-s-prior-child-welfare-history",
+   "evaluate-successful-growth-view-child-welfare-history"
+  ]
+ },
+ {
+  "q": "who approved this referral and when",
+  "ids": [
+   "history-history-within-a-referral"
+  ]
+ },
+ {
+  "q": "foster home wants to switch from county to a private agency",
+  "ids": [
+   "maintain-rfh-portability-request-county-to-ffa"
+  ]
+ },
+ {
+  "q": "how do I do the SCAR during my investigation",
+  "ids": [
+   "investigations-engagement-determination-record-generate-and-view-the-suspected-child-abuse"
+  ]
+ },
+ {
+  "q": "add that a worker speaks a specialty or has certain skills to their user page",
+  "ids": [
+   "admin-console-add-worker-skills-in-cws-cares"
+  ]
+ },
+ {
+  "q": "teacher reported it, how do i send them the letter saying what we decided",
+  "ids": [
+   "investigations-engagement-determination-generate-the-ernrd"
+  ]
+ },
+ {
+  "q": "supervisor wants to change the finding on a foster home complaint",
+  "ids": [
+   "complaints-update-allegation-findings"
+  ]
+ },
+ {
+  "q": "im a supervisor and got an email that a referral was submitted, where is it",
+  "ids": [
+   "investigations-engagement-and-determination-supervisor-find-and-review-a-referral"
+  ]
+ },
+ {
+  "q": "why is my name not showing under the signature on the court report",
+  "ids": [
+   "populating-user-s-name-under-the-signature-line-of-their-court-reports"
+  ]
+ },
+ {
+  "q": "the out of state placement request form is filled out, how do I attach it to the record",
+  "ids": [
+   "placement-icpc-outgoing-upload-the-100a-document"
+  ]
+ },
+ {
+  "q": "give a user the training enablement permission",
+  "ids": [
+   "add-enablement-user-permission-set-group"
+  ]
+ },
+ {
+  "q": "what is the familiy first thing and which pathways can counties use",
+  "ids": [
+   "ffpsa-summary"
+  ]
+ },
+ {
+  "q": "add the person who will supervise visits",
+  "ids": [
+   "case-management-visit-monitors"
+  ]
+ },
+ {
+  "q": "see a timeline chart of school and medical changes for a kid over the last few months",
+  "ids": [
+   "evaluate-successful-growth-review-updates-in-education-and-health"
+  ]
+ },
+ {
+  "q": "state read-only user, where can i look at placement stability info",
+  "ids": [
+   "read-only-access-view-placement-preservation-info"
+  ]
+ },
+ {
+  "q": "wheres the phone number part of the rfa home safety assesment",
+  "ids": [
+   "rfa-recruitments-applications-telephones-assessment"
+  ]
+ },
+ {
+  "q": "add a parenting support plan onto the case plan i already made",
+  "ids": [
+   "case-plan-additional-plans"
+  ]
+ }
+]

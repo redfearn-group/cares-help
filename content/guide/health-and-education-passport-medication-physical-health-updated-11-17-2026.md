@@ -1,8 +1,8 @@
 ---
 id: "health-and-education-passport-medication-physical-health-updated-11-17-2026"
 kind: "guide"
-title: "Health and Education Passport - Medication Physical Health Updated - 11.17.2026"
-updated: "2026-12-01"
+title: "Health and Education Passport - Medication Physical Health"
+updated: "2026-11-17"
 categories: ["Health Education Passport (HEP) > Physical Health Information Records"]
 url: "https://static-cwds-io.s3.us-west-1.amazonaws.com/uploads/portals/implementation/Quick+Access/CWS-CARES+V1/Quick+Guides/Health+Education+Passport/Physical+Health+Information+Records/Health+and+Education+Passport+-+Medication+Physical+Health+Updated+-+11.17.2026.docx"
 ---

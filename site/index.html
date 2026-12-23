@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>CARES Guide Search (unofficial)</title>
+<meta name="description" content="Ask a question about CWS-CARES in your own words and get the official steps. Free and unofficial.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to search</a>
+<header>
+<p class="notice"><strong>Unofficial.</strong> Not run by the State of California.</p>
+<div class="bar">
+  <a class="name" href="./">CARES Guide Search <span>(unofficial)</span></a>
+  <nav aria-label="Site"><a href="#browse">Browse topics</a> <a href="#about">About</a></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+  <form id="form" role="search">
+    <h1><label for="q">What are you trying to do in CWS-CARES?</label></h1>
+    <div class="ask">
+      <input id="q" type="search" autocomplete="off" spellcheck="true" enterkeyhint="search" maxlength="300">
+      <button type="submit">Search</button>
+    </div>
+    <p class="hint">Use your own words. Old CWS/CMS terms work too. Your question stays on this device.</p>
+  </form>
+  <p id="status" role="status"></p>
+  <div id="view"></div>
+  <noscript><p>This page needs JavaScript to search. The official guides are at <a href="https://cwds.ca.gov/IP-Quick-Access-CWS-CARES-V1">cwds.ca.gov</a>.</p></noscript>
+</main>
+<footer>
+  <p>Guides are published by California's Child Welfare Digital Services. This site copies their text and links to each original.<span id="checked"></span></p>
+  <p>Still stuck? CWS-CARES Help Desk: <a href="tel:+18008301868">(800) 830-1868</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

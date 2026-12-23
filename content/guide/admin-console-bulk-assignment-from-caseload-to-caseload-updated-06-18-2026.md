@@ -1,8 +1,8 @@
 ---
 id: "admin-console-bulk-assignment-from-caseload-to-caseload-updated-06-18-2026"
 kind: "guide"
-title: "Admin Console - Bulk Assignment from Caseload to Caseload Updated - 06.18.2026"
-updated: "2026-11-12"
+title: "Admin Console - Bulk Assignment from Caseload to Caseload"
+updated: "2026-06-18"
 categories: ["Admin Console"]
 url: "https://static-cwds-io.s3.us-west-1.amazonaws.com/uploads/portals/implementation/Quick+Access/CWS-CARES+V1/Quick+Guides/Admin+Console/Admin+Console+-+Bulk+Assignment+from+Caseload+to+Caseload+Updated+-+06.18.2026.docx"
 ---
