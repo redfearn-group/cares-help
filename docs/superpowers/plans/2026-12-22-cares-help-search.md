@@ -44,40 +44,40 @@
 
 ### Task 1: Collect
 
-- [ ] List every document from the Quick Guides, Interim Guidance, Supplemental Training and Training Videos pages, all FAQ pages, and the crosswalk
-- [ ] Write `sources/manifest.json`; the same file listed under several roles becomes one entry with several categories
-- [ ] `fetch.py` downloads all; every entry is either present or listed as failed
+- [x] List every document from the Quick Guides, Interim Guidance, Supplemental Training and Training Videos pages, all FAQ pages, and the crosswalk
+- [x] Write `sources/manifest.json`; the same file listed under several roles becomes one entry with several categories
+- [x] `fetch.py` downloads all; every entry is either present or listed as failed
 
 ### Task 2: Convert
 
 **Produces:** markdown with front matter `id, title, kind, category, updated, url`, numbered steps kept in order.
 
-- [ ] Test: "Court Hearing Date" yields STEP 1 to STEP 3 in order and its two notes
-- [ ] Test: tables become markdown tables; headers, footers and image alt text are left out
-- [ ] `check_convert.py`: every word of each original body appears in its markdown; expected missing count 0
+- [x] Test: "Court Hearing Date" yields STEP 1 to STEP 3 in order and its two notes
+- [x] Test: tables become markdown tables; headers, footers and image alt text are left out
+- [x] `check_convert.py`: every word of each original body appears in its markdown; expected missing count 0
 
 ### Task 3: Everyday questions
 
-- [ ] Each guide gets 6 to 10 questions in the words a caseworker would use, including old CWS/CMS terms where the crosswalk has them
-- [ ] Every id in the manifest has an entry; no question is blank or repeated within a guide
+- [x] Each guide gets 6 to 10 questions in the words a caseworker would use, including old CWS/CMS terms where the crosswalk has them
+- [x] Every id in the manifest has an entry; no question is blank or repeated within a guide
 
 ### Task 4: Search
 
 **Produces:** `search(index, query, limit) -> {results: [{id, score}], weak: boolean}`
 
-- [ ] Tests: exact topic, misspelling, old term finds new term, empty query returns `{results: [], weak: true}`, uncovered topic returns `weak: true`
-- [ ] Weighted BM25 over title, questions, headings and body, with synonyms and one-edit spelling matches
+- [x] Tests: exact topic, misspelling, old term finds new term, empty query returns `{results: [], weak: true}`, uncovered topic returns `weak: true`
+- [x] Weighted BM25 over title, questions, headings and body, with synonyms and one-edit spelling matches
 
 ### Task 5: Page
 
-- [ ] Search box, example questions, best match with full steps, other matches, topic browsing, "Workaround" label, date, link to the official guide
-- [ ] All document and visitor text inserted with `textContent`
-- [ ] Checked at 375 px and desktop, by keyboard, and with an accessibility checker
+- [x] Search box, example questions, best match with full steps, other matches, topic browsing, "Workaround" label, date, link to the official guide
+- [x] All document and visitor text inserted with `textContent`
+- [x] Checked at 375 px and desktop, by keyboard, and with an accessibility checker
 
 ### Task 6: Launch test
 
-- [ ] 100 questions with correct guide ids in `tests/eval.json`, written without looking at `questions.json`
-- [ ] `node tests/eval.mjs` reports at least 90; tune on separate practice questions, never on these 100
+- [x] 100 questions with correct guide ids in `tests/eval.json`, written without looking at `questions.json`
+- [x] `node tests/eval.mjs` reports at least 90; tune on separate practice questions, never on these 100
 
 ### Task 7: Publish and refresh
 

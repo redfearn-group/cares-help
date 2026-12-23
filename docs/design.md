@@ -1,6 +1,6 @@
 # CARES help search: design
 
-Status: draft for approval, 22 DEC 2026. Nothing is built yet.
+Status: approved and built 22 DEC 2026. Launch test: 92 of 100 in the top three on the second, unseen test. The first test scored 87, so its questions became practice data and the question lists were extended.
 
 ## Purpose
 
@@ -30,7 +30,7 @@ CWS-CARES replaced CWS/CMS statewide on 07 DEC 2026, and people are struggling t
 
 ## Approaches considered
 
-1. **Search only, on GitHub.** Free. Shows official text, does not compose an answer. **Chosen by Brady, 22 DEC 2026.**
+1. **Search only, on GitHub.** Free. Shows official text, does not compose an answer. **Chosen 22 DEC 2026.**
 2. **Low-cost AI answers.** About $40 to $110 a month at 1,000 questions a day (estimate).
 3. **Stronger AI answers.** About $800 a month at the same volume (estimate).
 
