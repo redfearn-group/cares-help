@@ -26,6 +26,7 @@ const GROUPS = [
 const SYN = new Map();
 
 const PHRASES = [
+  [/\bclosures?\b/g, "close"], [/\bapprovals?\b/g, "approve"],
   [/\bface[- ]to[- ]face\b/g, "facetoface"], [/\bsocial workers?\b/g, "worker"], [/\blaw enforcement\b/g, "enforcement"],
   [/\bsign(ing)? ?in\b|\blog(ging)? ?in\b|\blog(ging)? on\b/g, "login"], [/\blook(ing)? up\b/g, "search"],
   [/\btwo[- ]factor\b|\bmulti[- ]factor\b|\b2fa\b/g, "mfa authentication"], [/\bresource famil(y|ies)\b/g, "resource family"],

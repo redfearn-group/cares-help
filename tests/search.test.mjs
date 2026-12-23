@@ -34,3 +34,7 @@ test("topic the guides do not cover is flagged as weak", () => assert.equal(sear
 test("newer document outranks an old one with the same text", () => assert.equal(top("caseload report"), "new"));
 test("kinds filter", () => assert.equal(search(ix, "referral", { kinds: new Set(["faq"]) }).results.length, 0));
 test("markup is treated as plain words", () => assert.deepEqual(tokens("<script>referral</script>"), ["script", "referral", "script"]));
+test("close and closure are the same word", () => {
+  const c = openIndex(buildIndex([doc("court", "Close Court Hearing"), doc("case", "Case Management - Perform Case Closure"), doc("unit", "Admin Console - Close a Unit")]));
+  assert.equal(search(c, "how do I close a case").results[0].doc.id, "case");
+});
