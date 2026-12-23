@@ -1,0 +1,130 @@
+[
+ {
+  "old": "Staff Rights",
+  "new": "Worker Permission"
+ },
+ {
+  "old": "Users",
+  "new": "Workers"
+ },
+ {
+  "old": "Specialties",
+  "new": "Worker skills and education"
+ },
+ {
+  "old": "Case Transfer",
+  "new": "Family Transfer"
+ },
+ {
+  "old": "Non CWD Case",
+  "new": "Case Types:, • Child Welfare Court, • Child Welfare Voluntary, • Juvenile Probation, • ICPC Courtesy Supervision, • Non-Related Legal, Guardianship – Probate Court, • Non-Related Legal, Guardianship – Juvenile, Dependency Court/WIC 300, With Dependency, • Non-Related Legal, Guardianship – Juvenile, Dependency Court/WIC 300, Without Dependency, • Relative Guardianship – With Dependency, • Relative Guardianship – Without, Dependency"
+ },
+ {
+  "old": "Presumptive Transfer",
+  "new": "Presumptive Transfer"
+ },
+ {
+  "old": "Family Finding",
+  "new": "Search Efforts, (3 types: Family Finding, Absent Parent, Missing/Abducted Child)"
+ },
+ {
+  "old": "Associated Visits",
+  "new": "Visit Log"
+ },
+ {
+  "old": "Multiple previous terms used to document planned/unplanned absences in a contact note",
+  "new": "Planned and Unplanned Absence"
+ },
+ {
+  "old": "Placement Episode",
+  "new": "Removal Episode"
+ },
+ {
+  "old": "AWOL",
+  "new": "Unauthorized Absence From Placement (UAP)"
+ },
+ {
+  "old": "Child Placement",
+  "new": "Child Location"
+ },
+ {
+  "old": "Non-Foster Care Placement",
+  "new": "Alternative Care Setting"
+ },
+ {
+  "old": "Court Results/Hearing Results",
+  "new": "Court Minute Orders"
+ },
+ {
+  "old": "CHO Note",
+  "new": "Court Officer Notes"
+ },
+ {
+  "old": "Juvenile Court Case",
+  "new": "Dependency Court Case"
+ },
+ {
+  "old": "Hearing Attendees",
+  "new": "Participants / Court Work Item Participant"
+ },
+ {
+  "old": "AFDC-FC",
+  "new": "Eligibility Record"
+ },
+ {
+  "old": "Client",
+  "new": "Person"
+ },
+ {
+  "old": "Client Abstract / Client Notebook",
+  "new": "Person Profile / Person Record"
+ },
+ {
+  "old": "Related Client",
+  "new": "Family Information"
+ },
+ {
+  "old": "Attach Existing Client",
+  "new": "Person Search and Add"
+ },
+ {
+  "old": "Collateral Category",
+  "new": "Role"
+ },
+ {
+  "old": "Delivered Service Log",
+  "new": "Contact Note/ Contact Log"
+ },
+ {
+  "old": "Client",
+  "new": "Core Participants"
+ },
+ {
+  "old": "Attorney",
+  "new": "Support Participants"
+ },
+ {
+  "old": "Other Names",
+  "new": "AKA"
+ },
+ {
+  "old": "Referral",
+  "new": "Referral"
+ },
+ {
+  "old": "DOJ Grievance Request",
+  "new": "Administrative Hearing – CACI Grievance"
+ },
+ {
+  "old": "Cross Report",
+  "new": "Correspondence - Cross Report – Suspected Child Abuse Report (SCAR), Correspondence – Cross Report – Resource Family Approval (RFA)"
+ },
+ {
+  "old": "CACI Notice to Perpetrator",
+  "new": "Correspondence - CACI"
+ },
+ {
+  "old": "Referral",
+  "new": "Screening"
+ }
+]
