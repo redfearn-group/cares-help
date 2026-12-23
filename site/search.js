@@ -53,7 +53,7 @@ for (const g of GROUPS) {
 }
 
 // Set by tools/tune.mjs, never against the launch test.
-export const P = { title: 5, questions: 2, topic: 2.5, body: 1.5, syn: 0.45, line: 0.5, len: 0.7, cover: 0.7, near: 0, weak: 0.5 };
+export const P = { title: 5, questions: 2, topic: 2.5, body: 1.5, syn: 0.45, line: 0.5, len: 0.7, cover: 0.7, near: 0.5, weak: 0.5 };
 
 // docs: [{id, kind, title, updated, topics, url, questions, body}]
 export function buildIndex(docs) {
@@ -177,6 +177,8 @@ export function search(ix, query, { limit = 10, kinds = null } = {}) {
     r.line = top;
     r.coverage = r.hit.reduce((a, s, k) => a + (s > 0 ? mass[k] : 0), 0) / total;
     r.score = r.score * (1 - P.cover + P.cover * r.coverage) + P.line * total * (top + P.near * next);
+    // Guides for state staff with read-only access repeat many titles and are rarely what a county worker needs.
+    if (/^read only access/i.test(ix.docs[r.d].title) && !/read.?only|view.?only/i.test(query)) r.score *= 0.75;
     const updated = ix.docs[r.d].updated || "";
     if (updated && updated < "2026-01-01") r.score *= 0.7;
   }
